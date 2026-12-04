@@ -1,6 +1,6 @@
 {
- "version": "0.21",
- "zip": "app-0.21.zip",
- "sha256": "3d5ed381b5d73a580972d6ea68503365cc5fef59f2e291129149177452fcb350",
- "notes": "Guide Automatisation : coller les clés Cloudflare ne fait plus sauter la page (la case du Secret restait inutilisable après avoir collé l'Access Key ID), le test attend que les deux clés soient collées, et une erreur de Cloudflare s'explique en une phrase (un jeton limité à un autre bucket : « Apply to all buckets »). Bouton « Revérifier les comptes Buffer », légendes du post sur la page Automatisation et en bas de chaque série, et réglage Buffer gratuit / payant. Un compte déconnecté de Buffer s'affiche en rouge (et une notification sur le Mac). Les clips montrent le plus long et le plus court de chaque partie, et après un dépôt le plateau propose de vider les vidéos de ton dossier Téléchargements. Une série « green screen » ne publie plus la réaction toute seule. Verre plus transparent."
+ "version": "0.22",
+ "zip": "app-0.22.zip",
+ "sha256": "c7b2ad686c7e94e87553285f6f0de1e4aa0bbd1d55899cd3d0b8045f68c7575b",
+ "notes": "Montage on the spot : si Claude Code est déconnecté (ou ne répond pas) pendant le montage d'une prise, ça se voit maintenant. Une notification sur le Mac et un encadré rouge sur la prise disent que les flops n'ont pas été coupés et quoi faire (dans le Terminal : claude auth login, puis « Refaire »). Avant, la vidéo sortait quand même avec ses flops, ses silences et ses souffles, sans rien dire. Même sans Claude, les silences sont maintenant coupés au son et les souffles retirés."
 }

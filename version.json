@@ -1,6 +1,6 @@
 {
- "version": "0.22",
- "zip": "app-0.22.zip",
- "sha256": "c7b2ad686c7e94e87553285f6f0de1e4aa0bbd1d55899cd3d0b8045f68c7575b",
- "notes": "Montage on the spot : si Claude Code est déconnecté (ou ne répond pas) pendant le montage d'une prise, ça se voit maintenant. Une notification sur le Mac et un encadré rouge sur la prise disent que les flops n'ont pas été coupés et quoi faire (dans le Terminal : claude auth login, puis « Refaire »). Avant, la vidéo sortait quand même avec ses flops, ses silences et ses souffles, sans rien dire. Même sans Claude, les silences sont maintenant coupés au son et les souffles retirés."
+ "version": "0.23",
+ "zip": "app-0.23.zip",
+ "sha256": "72eebe0f54009712414bc694e80f4ac2b01c9b77520b2f42ba4ae3a7d8443dc8",
+ "notes": "Correction de la publication directe sur Instagram et Facebook : après l'envoi sur la Page Facebook, le lien du Reel était effacé du journal, et le plateau pouvait republier la même vidéo sur la Page au passage suivant."
 }

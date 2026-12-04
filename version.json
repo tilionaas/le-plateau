@@ -1,6 +1,6 @@
 {
- "version": "0.20",
- "zip": "app-0.20.zip",
- "sha256": "32b2e7e2bdb92c6ea7732da71c8cccb88213c6a63339140a32e7c4dbfc238fc2",
- "notes": "Nouveau look : tout le plateau (et la page du téléphone) passe en verre dépoli mauve, avec moins de cadres dans des cadres. Nouvelle page « Automatisation » dans la barre de gauche : un guide étape par étape pour brancher Buffer et Cloudflare (un lien vers la bonne page à chaque étape, la case où coller chaque clé, un test qui dit quelle valeur est fausse, et « Je bloque » qui copie une question toute prête pour Claude), puis relier chaque campagne à son compte Instagram et choisir combien de vidéos par jour. Dans « Précisions pour le monteur », tu peux maintenant joindre des images (bouton image, coller une capture ou glisser un fichier) : le monteur les regarde. Les pages Contenu, Prospection et Onboarding ne s'affichent plus."
+ "version": "0.21",
+ "zip": "app-0.21.zip",
+ "sha256": "3d5ed381b5d73a580972d6ea68503365cc5fef59f2e291129149177452fcb350",
+ "notes": "Guide Automatisation : coller les clés Cloudflare ne fait plus sauter la page (la case du Secret restait inutilisable après avoir collé l'Access Key ID), le test attend que les deux clés soient collées, et une erreur de Cloudflare s'explique en une phrase (un jeton limité à un autre bucket : « Apply to all buckets »). Bouton « Revérifier les comptes Buffer », légendes du post sur la page Automatisation et en bas de chaque série, et réglage Buffer gratuit / payant. Un compte déconnecté de Buffer s'affiche en rouge (et une notification sur le Mac). Les clips montrent le plus long et le plus court de chaque partie, et après un dépôt le plateau propose de vider les vidéos de ton dossier Téléchargements. Une série « green screen » ne publie plus la réaction toute seule. Verre plus transparent."
 }

@@ -1,6 +1,6 @@
 {
- "version": "0.23",
- "zip": "app-0.23.zip",
- "sha256": "72eebe0f54009712414bc694e80f4ac2b01c9b77520b2f42ba4ae3a7d8443dc8",
- "notes": "Correction de la publication directe sur Instagram et Facebook : après l'envoi sur la Page Facebook, le lien du Reel était effacé du journal, et le plateau pouvait republier la même vidéo sur la Page au passage suivant."
+ "version": "0.24",
+ "zip": "app-0.24.zip",
+ "sha256": "906b555ea905ceb52c3b6e3749028296fc5ddec2ddad6180ad038b934e54efb2",
+ "notes": "Le guide Automatisation ne saute plus : finir une étape ouvre la suivante juste en dessous au lieu de remonter tout en haut, et sous Windows le verre n'est plus flouté (la page tremblait chez certains). La vue d'ensemble ne fait plus ramer l'ordi. Les green screen se montent environ 4 fois plus vite. Sous une vidéo publiée, les liens Instagram et Facebook."
 }

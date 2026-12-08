@@ -1,6 +1,6 @@
 {
- "version": "0.24",
- "zip": "app-0.24.zip",
- "sha256": "906b555ea905ceb52c3b6e3749028296fc5ddec2ddad6180ad038b934e54efb2",
- "notes": "Le guide Automatisation ne saute plus : finir une étape ouvre la suivante juste en dessous au lieu de remonter tout en haut, et sous Windows le verre n'est plus flouté (la page tremblait chez certains). La vue d'ensemble ne fait plus ramer l'ordi. Les green screen se montent environ 4 fois plus vite. Sous une vidéo publiée, les liens Instagram et Facebook."
+ "version": "0.25",
+ "zip": "app-0.25.zip",
+ "sha256": "b3706ca3bb1b8bc3660520d89d4bed1398c5045ad23f89c2a6af6c660dd9f143",
+ "notes": "Les coupes d'une prise on the spot sont beaucoup plus serrées : plus aucun silence, plus de souffle entre les phrases. Une prise filmée sans son ne fait plus planter le montage, elle affiche « Pas de son ». Une prise remise en attente pendant un montage passe juste après au lieu de rester bloquée. La carte « Son · silence total » s'appelle maintenant « Musique · aucune » (ta voix reste)."
 }

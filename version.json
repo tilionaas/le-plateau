@@ -1,6 +1,6 @@
 {
- "version": "0.25",
- "zip": "app-0.25.zip",
- "sha256": "b3706ca3bb1b8bc3660520d89d4bed1398c5045ad23f89c2a6af6c660dd9f143",
- "notes": "Les coupes d'une prise on the spot sont beaucoup plus serrées : plus aucun silence, plus de souffle entre les phrases. Une prise filmée sans son ne fait plus planter le montage, elle affiche « Pas de son ». Une prise remise en attente pendant un montage passe juste après au lieu de rester bloquée. La carte « Son · silence total » s'appelle maintenant « Musique · aucune » (ta voix reste)."
+ "version": "0.26",
+ "zip": "app-0.26.zip",
+ "sha256": "5941c05869971b59239de7a638d59d6deba11f8872d7a9c34652fc8285e76e6c",
+ "notes": "Nouvel onglet Sales : tes revenus par période et par source, avec un graphique qui compare au mois d'avant (chacun a le sien, personne ne voit ceux des autres). La page d'une série est plus simple : trois onglets (Exemple, Clips ou Prise du jour, Vidéos ou Publier) une seule boîte « Consigne pour la série », et « Ton script » replié. En on the spot, la prise du jour se fait en deux temps : tu déposes la vidéo, tu écris une consigne pour CETTE vidéo si tu veux (Claude te dit ce qu'il a compris), puis « Monter la vidéo ». Une vidéo montée a « Refaire et modifier » : tu dis ce qui n'était pas bon et il la refait. Les textes repris de la vidéo exemple sont réécrits en vrai texte, nets. Un clip mal rangé se glisse dans la bonne partie (ça marche maintenant dans Safari). Une vidéo exemple se dépose dans une série pendant qu'une autre lit la sienne."
 }

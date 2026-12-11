@@ -1,6 +1,6 @@
 {
- "version": "0.26",
- "zip": "app-0.26.zip",
- "sha256": "5941c05869971b59239de7a638d59d6deba11f8872d7a9c34652fc8285e76e6c",
- "notes": "Nouvel onglet Sales : tes revenus par période et par source, avec un graphique qui compare au mois d'avant (chacun a le sien, personne ne voit ceux des autres). La page d'une série est plus simple : trois onglets (Exemple, Clips ou Prise du jour, Vidéos ou Publier) une seule boîte « Consigne pour la série », et « Ton script » replié. En on the spot, la prise du jour se fait en deux temps : tu déposes la vidéo, tu écris une consigne pour CETTE vidéo si tu veux (Claude te dit ce qu'il a compris), puis « Monter la vidéo ». Une vidéo montée a « Refaire et modifier » : tu dis ce qui n'était pas bon et il la refait. Les textes repris de la vidéo exemple sont réécrits en vrai texte, nets. Un clip mal rangé se glisse dans la bonne partie (ça marche maintenant dans Safari). Une vidéo exemple se dépose dans une série pendant qu'une autre lit la sienne."
+ "version": "0.27",
+ "zip": "app-0.27.zip",
+ "sha256": "c65678d3e8ac7744dce02121bd5cbae4c3f01b18420f3f37bbb312c77a53b9da",
+ "notes": "Sur un forfait Claude Pro, le plateau utilise Sonnet au lieu d'Opus pour la vérification des prises, le monteur et les images auto : ta limite de 5 h tient beaucoup plus longtemps. Le panneau de l'app montre ce que Claude a consommé ces 5 dernières heures, par tâche. « Ton script » est la retranscription mot pour mot de la vidéo exemple. Les transitions de l'exemple (glisse, zoom, glitch) sont mesurées et refaites comme dans la vidéo. La fin d'une prise (follow, comment, lien) n'est plus coupée par erreur."
 }

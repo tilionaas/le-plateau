@@ -1,6 +1,6 @@
 {
- "version": "0.28",
- "zip": "app-0.28.zip",
- "sha256": "fbf3e12ccc73ead83ab43633b4681b8d09163a77b1756d2a8393d94a65961fec",
- "notes": "Les montages sont beaucoup plus rapides : la vidéo finale passe par la puce vidéo de l'ordinateur, et un green screen se détoure tout seul dès que le clip est déposé. Le monteur répond en quelques secondes pour un réglage simple ; on voit depuis combien de temps il travaille, on peut l'arrêter, et ce qu'il a déjà fait reste fait. Les écrans sont alignés partout. La page Automatisation montre ce qui va sortir dans les prochaines 24 h, et une série peut reposter les mêmes vidéos sur un deuxième compte. Buffer : jamais plus de 50 posts par compte sur 24 h, espacés d'au moins 25 minutes, et plus de vidéo envoyée en double quand la connexion coupe."
+ "version": "0.29",
+ "zip": "app-0.29.zip",
+ "sha256": "5b7caf5e14776f49b2ef93e65f8fd998e430fdf29fbd3a7dbdd8d3e07487f509",
+ "notes": ""
 }

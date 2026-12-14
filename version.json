@@ -1,6 +1,6 @@
 {
- "version": "0.27",
- "zip": "app-0.27.zip",
- "sha256": "c65678d3e8ac7744dce02121bd5cbae4c3f01b18420f3f37bbb312c77a53b9da",
- "notes": "Sur un forfait Claude Pro, le plateau utilise Sonnet au lieu d'Opus pour la vérification des prises, le monteur et les images auto : ta limite de 5 h tient beaucoup plus longtemps. Le panneau de l'app montre ce que Claude a consommé ces 5 dernières heures, par tâche. « Ton script » est la retranscription mot pour mot de la vidéo exemple. Les transitions de l'exemple (glisse, zoom, glitch) sont mesurées et refaites comme dans la vidéo. La fin d'une prise (follow, comment, lien) n'est plus coupée par erreur."
+ "version": "0.28",
+ "zip": "app-0.28.zip",
+ "sha256": "fbf3e12ccc73ead83ab43633b4681b8d09163a77b1756d2a8393d94a65961fec",
+ "notes": "Les montages sont beaucoup plus rapides : la vidéo finale passe par la puce vidéo de l'ordinateur, et un green screen se détoure tout seul dès que le clip est déposé. Le monteur répond en quelques secondes pour un réglage simple ; on voit depuis combien de temps il travaille, on peut l'arrêter, et ce qu'il a déjà fait reste fait. Les écrans sont alignés partout. La page Automatisation montre ce qui va sortir dans les prochaines 24 h, et une série peut reposter les mêmes vidéos sur un deuxième compte. Buffer : jamais plus de 50 posts par compte sur 24 h, espacés d'au moins 25 minutes, et plus de vidéo envoyée en double quand la connexion coupe."
 }

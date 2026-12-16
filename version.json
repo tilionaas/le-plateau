@@ -1,6 +1,6 @@
 {
- "version": "0.30",
- "zip": "app-0.30.zip",
- "sha256": "05de0e4a9997434fa86231c280ff73d62235d5c6e36d5fc4b299db0643d1fb7c",
- "notes": "La vidéo exemple se donne en deux temps : tu la déposes, tu écris tes consignes, puis « Envoyer + analyser ». Un exemple envoyé pendant qu'un autre est lu attend son tour et part tout seul, même page fermée ; « Retirer » arrête la lecture en cours. La carte « Consigne pour la série » est plus courte : la case d'abord, la dernière réponse, le reste replié. Le monteur ne dit plus « occupé » : les demandes et les vérifications passent chacune leur tour. Le « × » d'une vidéo montée la met à la Corbeille après une question, au lieu de l'effacer. En green screen, l'avertissement « la vidéo sort plus courte » n'apparaît plus à tort."
+ "version": "0.31",
+ "zip": "app-0.31.zip",
+ "sha256": "01bcb88f561e8a641166cf2fa22bd38171d7ef72233212abaca8263e9b33e48e",
+ "notes": "Un clic sur « Monter » n'est plus jamais refusé : pendant un montage, le bouton met les vidéos en file et elles partent toutes seules après, même si tu changes de page ou si le plateau redémarre. « Refaire le montage » continue quand tu quittes la page, et une vidéo exemple déposée mais pas encore envoyée revient après un rechargement avec tes consignes. Sur la page Automatisation, une fois Buffer branché, la carte « Ce qu'il te reste à faire » dit qui fait quoi (toi tu filmes, le plateau monte et envoie, Buffer publie) et te mène série par série jusqu'aux vidéos qui partent toutes seules : compte, vidéo exemple, clips, légendes, nombre par jour."
 }

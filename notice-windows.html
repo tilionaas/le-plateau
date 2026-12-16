@@ -35,7 +35,9 @@
     <b class="bouton">Débloquer</b>, puis <b class="bouton">OK</b>.
     <small>(S'il n'y a pas de case « Débloquer », passe à l'étape suivante.)</small></li>
   <li>Clic droit sur le fichier → <b class="bouton">Extraire tout…</b> → choisis un endroit,
-    par exemple <b>Documents</b> → <b class="bouton">Extraire</b>.</li>
+    par exemple <b>Documents</b> → <b class="bouton">Extraire</b>.
+    <b>Attends que la barre verte soit rendue au bout</b> avant d'ouvrir quoi que ce soit :
+    avec un antivirus, ça peut prendre quelques minutes.</li>
   <li>Ouvre le dossier <b>Le plateau</b>, puis double-clique sur <b>Le plateau</b>
     (le fichier « .bat »). L'app s'ouvre dans ton navigateur.</li>
 </ol>
@@ -60,9 +62,16 @@ Si une fenêtre bleue dit <b>« Windows a protégé votre ordinateur »</b> : cl
 
 <h2>Si rien ne se passe</h2>
 <div class="carte attention">
-Une fenêtre noire passe une seconde, puis plus rien ? Sur un PC récent, c'est presque toujours
-le <b>Contrôle intelligent des applications</b> (Smart App Control) de Windows : il bloque toute
-app qui ne vient pas d'un éditeur connu, et son avertissement sort en bas à droite de l'écran.
+Une fenêtre noire passe une seconde, puis plus rien ?
+<br><br>
+<b>Le plus souvent, le zip n'a pas fini de s'extraire</b> (on a ouvert le dossier trop tôt, ou
+l'extraction a été arrêtée). Supprime le dossier <b>Le plateau</b>, refais
+<b class="bouton">Extraire tout…</b> et attends la fin de la barre verte. Dans
+<b>Le plateau → python</b>, il doit y avoir un dossier <b>Lib</b>.
+<br><br>
+Sinon, sur un PC récent, ce peut être le <b>Contrôle intelligent des applications</b>
+(Smart App Control) de Windows : il bloque toute app qui ne vient pas d'un éditeur connu,
+et son avertissement sort en bas à droite de l'écran.
 <br><br>
 <b>1.</b> Ouvre <b>Sécurité Windows</b> → <b>Contrôle des applications et du navigateur</b> →
 <b class="bouton">Paramètres du Contrôle intelligent des applications</b>.<br>

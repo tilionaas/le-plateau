@@ -1,6 +1,6 @@
 {
- "version": "0.29",
- "zip": "app-0.29.zip",
- "sha256": "5b7caf5e14776f49b2ef93e65f8fd998e430fdf29fbd3a7dbdd8d3e07487f509",
- "notes": ""
+ "version": "0.30",
+ "zip": "app-0.30.zip",
+ "sha256": "05de0e4a9997434fa86231c280ff73d62235d5c6e36d5fc4b299db0643d1fb7c",
+ "notes": "La vidéo exemple se donne en deux temps : tu la déposes, tu écris tes consignes, puis « Envoyer + analyser ». Un exemple envoyé pendant qu'un autre est lu attend son tour et part tout seul, même page fermée ; « Retirer » arrête la lecture en cours. La carte « Consigne pour la série » est plus courte : la case d'abord, la dernière réponse, le reste replié. Le monteur ne dit plus « occupé » : les demandes et les vérifications passent chacune leur tour. Le « × » d'une vidéo montée la met à la Corbeille après une question, au lieu de l'effacer. En green screen, l'avertissement « la vidéo sort plus courte » n'apparaît plus à tort."
 }

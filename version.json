@@ -1,6 +1,6 @@
 {
- "version": "0.32",
- "zip": "app-0.32.zip",
- "sha256": "dcf92b90e2faf80432ed87ccf1a8eb304c0f359c06aa80b406956372af54a382",
- "notes": "Montage on the spot en bulle : quand la vidéo exemple montre une personne dans un rond par-dessus un écran (facecam), écris « mets-moi dans la bulle à sa place » dans la consigne. Le plateau garde la vidéo d'exemple au complet, suit la bulle image par image et pose ta face dedans, avec ton son. Corrigé : depuis la dernière mise à jour de macOS, le détourage de la personne (green screen, images au-dessus de la tête) ne marchait plus. Une panne passagère de Cloudflare ne met plus l'envoi auto en pause pendant une heure."
+ "version": "0.33",
+ "zip": "app-0.33.zip",
+ "sha256": "2a9b4a0cc4053f190604feea3616729d95c561de0962bd055625b69574035136",
+ "notes": "Deux vitesses en montage on the spot : « Analyse rapide » ou « Analyse avec Claude » pour la vidéo exemple, et « Montage rapide » ou « Montage avec Claude » pour la prise. Avec Claude, il regarde la vidéo à côté de l'exemple, corrige, et la refait lui-même avec ses propres outils de montage quand le plateau ne sait pas faire ce que l'exemple montre. Nouveau aussi : le split screen d'un exemple (ta prise va dans la partie où était la personne, le reste de l'exemple est gardé, tes sous-titres sont recréés), et les mots à écrire autrement dans les sous-titres (« quand je dis risk it royal, écris riskitroyale.com »).\nCe que tu demandes sur une prise se fait : « coupe le blanc avant telle phrase », « enlève ce bout-là » passe par Claude, qui coupe et remonte la vidéo, même en split ou en bulle. Et en split/bulle, le plateau coupe tout seul un gros blanc qui te met en retard sur la vidéo exemple."
 }
